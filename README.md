@@ -26,6 +26,7 @@ If something goes wrong, the previous version can be restored from the file's Hi
 
 - Email: info@investingflows.com
 - Phone / WhatsApp: +30 694 340 0269
+- Office: 78 Georgiou Papandreou, 54655 Thessaloniki, Greece
 
 ## Contact form
 
